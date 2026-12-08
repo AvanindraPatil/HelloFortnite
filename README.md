@@ -1,9 +1,9 @@
 # Hello Fortnite
 
-**Fortnite-style building right inside Hello Neighbor.** Throw up walls, floors, ramps and cones on a grid, edit them,
+**Fortnite-style building right inside Hello Neighbor.** Build up walls, floors, ramps and cones, edit them,
 harvest the Neighbor's house for materials, and take him on with a pickaxe, an assault rifle and a rocket launcher.
 
-<!-- screenshot here -->
+<img width="2560" height="1440" alt="Screenshot (3836)" src="https://github.com/user-attachments/assets/03ca7b2f-838c-416a-8550-d307e0cfa6c0" />
 
 > Unofficial fan mod, not affiliated with or endorsed by Epic Games, tinyBuild or Dynamic Pixels.
 > No Fortnite files are used: the building is rebuilt from scratch with the mod's own code and art.
@@ -23,20 +23,20 @@ harvest the Neighbor's house for materials, and take him on with a pickaxe, an a
 
 ## Requirements
 
-- **Hello Neighbor** (the 2017 game) on Steam, Windows.
+- **Hello Neighbor** on Steam, Windows.
 - Nothing else: the installer brings [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS) (the mod loader).
 
 ## Install
 
 1. Download `HelloFortnite-1.0.0.zip` from Releases and unzip it anywhere (keep the folder until you uninstall).
-2. Close Hello Neighbor and double-click **Install.bat** (a few seconds; it finds the game through Steam).
-3. Start Hello Neighbor and press **B** in a level to build.
+2. Close Hello Neighbor and double-click **Install.bat** (it finds the game through Steam).
+3. Start Hello Neighbor and you are in.
 
 Keys and troubleshooting: `README.txt` in the zip. Uninstall: **Uninstall.bat**.
 
 ## Credits
 
-Made by Gaming with ACK. Built with the help of an AI coding agent (Claude Code, Anthropic).
+Made by Gaming with ACK. Built with the help of an AI coding agent.
 
 - Pickaxe, SCAR and rocket launcher models: "Fortnite Pickaxe" by onurpearl, "Scar - Fortnite Gun" by Skyrush and
   "Fortnite RPG" by Ghozali.Ghozalu (Sketchfab), each CC BY 4.0, modified. Fan-made models, not game files.
@@ -46,3 +46,4 @@ Made by Gaming with ACK. Built with the help of an AI coding agent (Claude Code,
 
 Fortnite is a trademark of Epic Games; Hello Neighbor belongs to tinyBuild / Dynamic Pixels. The mod's code: MIT licence.
 Full credits: `CREDITS.txt` in the zip.
+
